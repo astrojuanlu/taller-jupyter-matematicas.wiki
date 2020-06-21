@@ -9,15 +9,21 @@
 
 ## Duración
 
-:question: ¡Importante!
+:question: ¡Importante! ¿2-3 horas?
 
 ## Número de personas
 
-:grey_question:
+:grey_question: Importa más cuántas estarán conectadas directamente a la videoconferencia. Por ejemplo: puede haber profesores que conecten 1 ordenador, pero que varios estudiantes puedan ver esa pantalla.
 
 ## Requisitos previos
 
 :question: ¡Importante!
+
+- Informática básica
+- Ordenador con conexión a Internet
+- ¿Haber hecho el taller de Marc?
+- ¿Conocimientos de programación en otros lenguajes?
+- ¿Conocimientos de Python?
 
 ## Plataforma
 
