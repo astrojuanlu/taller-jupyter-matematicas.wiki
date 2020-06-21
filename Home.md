@@ -21,7 +21,7 @@
 
 - Informática básica
 - Ordenador con conexión a Internet
-- ¿Haber hecho el taller de Marc?
+- ¿Haber hecho [el taller de Marc](https://p.eertu.be/videos/watch/e10300f6-453d-4256-bbf6-bf6fd1034e3f)?
 - ¿Conocimientos de programación en otros lenguajes?
 - ¿Conocimientos de Python?
 
